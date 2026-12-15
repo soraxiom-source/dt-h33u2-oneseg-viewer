@@ -1,0 +1,12 @@
+outputs/
+work/player/
+work/dth-*/
+work/pcast-dll/
+work/ariblib/
+work/*.json
+work/*.log
+*.ts
+*.dll
+*.exe
+__pycache__/
+.DS_Store
